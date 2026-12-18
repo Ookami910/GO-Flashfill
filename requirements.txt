@@ -1,0 +1,10 @@
+requests
+customtkinter
+openpyxl
+python-docx
+pyperclip
+playwright
+pillow
+pywin32
+# Only needed if you publish updates as .7z instead of .zip:
+# py7zr
